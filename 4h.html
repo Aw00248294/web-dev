@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .pagination a, button{
+      margin: 10px;
+    }
+    .pagination button{
+      padding-left: 8px;
+      padding-right: 8px;
+      padding-top: 15px;
+      padding-bottom: 15px;
+      font-weight: bolder;
+    }
+    .stretch button{
+      background-color: green;
+      color: white;
+      padding-left: 15px;
+      padding-right: 15px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+      font-weight: bolder;
+      border: none;
+    }
+    .stretch button:hover{
+      background-color: green;
+      color: white;
+      padding-left: 25px;
+      padding-right: 25px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+      font-size: 20px;
+      border: none;
+      transition: 1s;
+      cursor: pointer;
+    }
+
+    .shadow button{
+      background-color: green;
+      color: white;
+      padding-left: 25px;
+      padding-right: 25px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+      font-size: 20px;
+      border: none;
+    }
+    .shadow button:hover{
+      /* background-color: green; */
+      color: white;
+      padding-left: 25px;
+      padding-right: 25px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+      font-size: 20px;
+      border: none;
+      box-shadow: 5px 5px black;
+      /* opacity: 0.5; */
+    }
+  </style>
+</head>
+<body>
+<div class="pagination">
+  <button> Back</button>
+  <a href="#">1</a>
+  <a href="#">2</a>
+  <a href="#">3</a>
+  <a href="#">4</a>
+  <a href="#">5</a>
+<button>Next</button>
+
+<div class="stretch"><button>Stretch</button></div>
+
+<div class="shadow"><button>Shadow</button></div>
+</div>
+</body>
+</html>

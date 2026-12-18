@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Hobby Page</title>
+  <style>
+  body{
+    background-color: #f4f4f9;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  h1{
+    color: #333333;
+  }
+  .main-title{
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .my-link{
+    color: darkgreen;
+  }
+</style>
+</head>
+
+<body>
+  <h1 class="main-title">My favorite hobby</h1>
+  
+  <p>Here are the top reasons why I love it</p>
+
+  <ul>
+    <li>It makes me happy</li>
+    <li>It releases my stress</li>
+    <li>It <strong>strengthens</strong> my body</li>
+  </ul>
+
+  <a class="my-link" href="https://en.wikipedia.org"> Learn more about my hobby here</a>
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500" alt="raining">
+  <button onclick="changeHeading()">Click for a surprise!</button>
+
+  <script>
+    function changeHeading() {
+      document.querySelector('.main-title').innerText = "JavaScript is awesome!";
+    }
+  </script>
+</body>
+</html>
